@@ -1,0 +1,1 @@
+A full stack Gmail like clone to build a simple REACT-Redux UI with firebase backend providing sign up, login and resetting password functionalities.
